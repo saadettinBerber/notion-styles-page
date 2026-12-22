@@ -1,0 +1,4 @@
+# Check text files out with LF on every platform. assets/template.html is
+# compiled in with include_str! and split on "\n"-terminated markers, so a
+# CRLF checkout (core.autocrlf=true, the Git for Windows default) panics.
+* text=auto eol=lf
